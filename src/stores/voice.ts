@@ -536,7 +536,7 @@ export const useVoice = create<VoiceState>((set, get) => {
 
     await r.connect(lkUrl, lkToken, {
       autoSubscribe: true,
-      rtcConfig: { iceTransportPolicy: 'all' },
+      rtcConfig: { iceTransportPolicy: 'relay' },
     });
 
     if (room !== r || !generation.isCurrent(gen)) {
